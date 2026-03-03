@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scaffold</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+<section class="solutions" aria-labelledby="solutions-title">
+    <header class="solutions__header">
+        <h2 class="solutions__title" id="solutions-title">
+            Rješenja po mjeri za svaki prostor
+        </h2>
+        <p class="solutions__subtitle">
+            Prilagođena vending rješenja za svaku industriju i veličinu
+            poslovanja, uz potpunu tehničku podršku i fleksibilne pakete
+        </p>
+    </header>
+
+    <div class="solutions__body">
+        <div class="solutions__col solutions__col--left">
+            <figure class="solutions__image-wrapper">
+                <img
+                        class="solutions__image"
+                        src="assets/images/vending-rješenja.png"
+                        alt="Vending automat u modernom prostoru s žutim naslonjačem"
+                        width="540"
+                        height="400"
+                />
+            </figure>
+        </div>
+
+        <div class="solutions__col solutions__col--right">
+            <ul class="solutions__accordion" role="list">
+
+                <li class="accordion-item accordion-item--expanded">
+                    <button
+                            class="accordion-item__trigger"
+                            type="button"
+                            aria-expanded="true"
+                            aria-controls="accordion-panel-1"
+                            id="accordion-btn-1"
+                    >
+                        <span class="accordion-item__icon accordion-item__icon--active accordion-item__icon--micro" aria-hidden="true">
+                            <img src="assets/svg/male-tvrtke.svg" width="20" height="20" alt="" />
+                        </span>
+                        <span class="accordion-item__label">Za mikro/male tvrtke</span>
+                        <span class="accordion-item__chevron accordion-item__chevron--up" aria-hidden="true"></span>
+                    </button>
+                    <div class="accordion-item__content" id="accordion-panel-1" role="region" aria-labelledby="accordion-btn-1">
+                        <p class="accordion-item__description">
+                            Kompaktna rješenja prilagođena manjim prostorima s
+                            fleksibilnim paketima. Omogućujemo vam da bez dodatnih
+                            troškova poboljšate zadovoljstvo zaposlenika uz minimalno
+                            održavanje i maksimalnu dostupnost.
+                        </p>
+                        <p class="accordion-item__stat">
+                            <span class="accordion-item__stat-icon" aria-hidden="true">
+                                <img src="assets/svg/active-users.svg" width="20" height="20" alt="" />
+                            </span>
+                            <span class="accordion-item__stat-text">150+ aktivnih korisnika</span>
+                        </p>
+                    </div>
+                </li>
+
+                <li class="accordion-item">
+                    <button
+                            class="accordion-item__trigger"
+                            type="button"
+                            aria-expanded="false"
+                            aria-controls="accordion-panel-2"
+                            id="accordion-btn-2"
+                    >
+                        <span class="accordion-item__icon accordion-item__icon--default accordion-item__icon--medium" aria-hidden="true">
+                            <img src="assets/svg/srednje-tvrtke.svg" width="20" height="20" alt="" />
+                        </span>
+                        <span class="accordion-item__label">Za srednje/velike tvrtke</span>
+                        <span class="accordion-item__chevron accordion-item__chevron--down" aria-hidden="true"></span>
+                    </button>
+                    <div class="accordion-item__content" id="accordion-panel-2" role="region" aria-labelledby="accordion-btn-2" hidden>
+                        <p class="accordion-item__description">
+                            Kompaktna rješenja prilagođena manjim prostorima s
+                            fleksibilnim paketima. Omogućujemo vam da bez dodatnih
+                            troškova poboljšate zadovoljstvo zaposlenika uz minimalno
+                            održavanje i maksimalnu dostupnost.
+                        </p>
+                        <p class="accordion-item__stat">
+                            <span class="accordion-item__stat-icon" aria-hidden="true">
+                                <img src="assets/svg/active-users.svg" width="20" height="20" alt="" />
+                            </span>
+                            <span class="accordion-item__stat-text">150+ aktivnih korisnika</span>
+                        </p>
+                    </div>
+                </li>
+
+                <li class="accordion-item">
+                    <button
+                            class="accordion-item__trigger"
+                            type="button"
+                            aria-expanded="false"
+                            aria-controls="accordion-panel-3"
+                            id="accordion-btn-3"
+                    >
+                        <span class="accordion-item__icon accordion-item__icon--default accordion-item__icon--public" aria-hidden="true">
+                            <img src="assets/svg/javni-prostori.svg" width="20" height="20" alt="" />
+                        </span>
+                        <span class="accordion-item__label">Za javne prostore</span>
+                        <span class="accordion-item__chevron accordion-item__chevron--down" aria-hidden="true"></span>
+                    </button>
+                    <div class="accordion-item__content" id="accordion-panel-3" role="region" aria-labelledby="accordion-btn-3" hidden>
+                        <p class="accordion-item__description">
+                            Kompaktna rješenja prilagođena manjim prostorima s
+                            fleksibilnim paketima. Omogućujemo vam da bez dodatnih
+                            troškova poboljšate zadovoljstvo zaposlenika uz minimalno
+                            održavanje i maksimalnu dostupnost.
+                        </p>
+                        <p class="accordion-item__stat">
+                            <span class="accordion-item__stat-icon" aria-hidden="true">
+                                <img src="assets/svg/active-users.svg" width="20" height="20" alt="" />
+                            </span>
+                            <span class="accordion-item__stat-text">150+ aktivnih korisnika</span>
+                        </p>
+                    </div>
+                </li>
+
+                <li class="accordion-item">
+                    <button
+                            class="accordion-item__trigger"
+                            type="button"
+                            aria-expanded="false"
+                            aria-controls="accordion-panel-4"
+                            id="accordion-btn-4"
+                    >
+                        <span class="accordion-item__icon accordion-item__icon--default accordion-item__icon--fitness" aria-hidden="true">
+                            <img src="assets/svg/teretane-fitness-centri.svg" width="20" height="20" alt="" />
+                        </span>
+                        <span class="accordion-item__label">Za teretane i fitness centre</span>
+                        <span class="accordion-item__chevron accordion-item__chevron--down" aria-hidden="true"></span>
+                    </button>
+                    <div class="accordion-item__content" id="accordion-panel-4" role="region" aria-labelledby="accordion-btn-4" hidden>
+                        <p class="accordion-item__description">
+                            Kompaktna rješenja prilagođena manjim prostorima s
+                            fleksibilnim paketima. Omogućujemo vam da bez dodatnih
+                            troškova poboljšate zadovoljstvo zaposlenika uz minimalno
+                            održavanje i maksimalnu dostupnost.
+                        </p>
+                        <p class="accordion-item__stat">
+                            <span class="accordion-item__stat-icon" aria-hidden="true">
+                                <img src="assets/svg/active-users.svg" width="20" height="20" alt="" />
+                            </span>
+                            <span class="accordion-item__stat-text">150+ aktivnih korisnika</span>
+                        </p>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</section>
+
+<script src="accord.js"></script>
+</body>
+</html>
